@@ -22,22 +22,27 @@ WardenLib is a lightweight utility library for Spigot/Paper plugins (designed fo
 
 📘 Table of Contents
 
-[Requirements](https://github.com/SohamTeamIndiaOfficial/WardenLib/wiki/Home/_edit#requirements)
+[Requirements](https://github.com/SohamTeamIndiaOfficial/WardenLib/wiki#-requirements)
 
-[Installation](https://github.com/SohamTeamIndiaOfficial/WardenLib/wiki/Home/_edit#setup-in-your-plugin)
+[Installation](https://github.com/SohamTeamIndiaOfficial/WardenLib/wiki#installation)
 
-[Initialization & Best Practices](https://github.com/SohamTeamIndiaOfficial/WardenLib/wiki/Home/_edit#handlers-overview)
+[Initialization & Best Practices](https://github.com/SohamTeamIndiaOfficial/WardenLib/wiki#initialization--best-practices)
 
-[Handlers — Quick API Reference](https://github.com/SohamTeamIndiaOfficial/WardenLib/wiki/Home/_edit#example-usage)
+[Handlers — Quick API Reference](https://github.com/SohamTeamIndiaOfficial/WardenLib/wiki#handlers--quick-api-reference)
 
-[UIStarter / UIUtils](https://github.com/SohamTeamIndiaOfficial/WardenLib/wiki/Home/_edit#ui-system-uistarter)
+[UIStarter / UIUtils](https://github.com/SohamTeamIndiaOfficial/WardenLib/wiki#uistarter--uiutils)
 
-[Example Commands Using WardenLib](https://github.com/SohamTeamIndiaOfficial/WardenLib/wiki/Home/_edit#economy-integration)
+[Example Commands Using WardenLib](https://github.com/SohamTeamIndiaOfficial/WardenLib/wiki#example-commands-using-wardenlib)
 
-[BossBar Config Example](https://github.com/SohamTeamIndiaOfficial/WardenLib/wiki/Home/_edit#utilities-animation-config-sound)
+[BossBar Config Example](https://github.com/SohamTeamIndiaOfficial/WardenLib/wiki#bossbar-config-example)
+
+[Optional: Detect Duplicate JARs (server warning)](https://github.com/SohamTeamIndiaOfficial/WardenLib/wiki#optional-detect-duplicate-jars-server-warning)
 
 [FAQ](https://github.com/SohamTeamIndiaOfficial/WardenLib/wiki/Home/_edit#best-practices)
 
+[Contributing](https://github.com/SohamTeamIndiaOfficial/WardenLib/wiki#contributing)
+
+[Example repo structure](https://github.com/SohamTeamIndiaOfficial/WardenLib/wiki#example-repo-structure)
 ## 🧱 Requirements
 
 - **Java 21+**
