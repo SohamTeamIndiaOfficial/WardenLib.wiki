@@ -20,6 +20,33 @@ WardenLib is a lightweight utility library for Spigot/Paper plugins (designed fo
 
 ---
 
+📘 Table of Contents
+
+[Requirements](https://github.com/SohamTeamIndiaOfficial/WardenLib/wiki/Home/_edit#requirements)
+
+[Installation](https://github.com/SohamTeamIndiaOfficial/WardenLib/wiki/Home/_edit#setup-in-your-plugin)
+
+[Initialization & Best Practices](https://github.com/SohamTeamIndiaOfficial/WardenLib/wiki/Home/_edit#handlers-overview)
+
+[Handlers — Quick API Reference](https://github.com/SohamTeamIndiaOfficial/WardenLib/wiki/Home/_edit#example-usage)
+
+[UIStarter / UIUtils](https://github.com/SohamTeamIndiaOfficial/WardenLib/wiki/Home/_edit#ui-system-uistarter)
+
+[Example Commands Using WardenLib](https://github.com/SohamTeamIndiaOfficial/WardenLib/wiki/Home/_edit#economy-integration)
+
+[BossBar Config Example](https://github.com/SohamTeamIndiaOfficial/WardenLib/wiki/Home/_edit#utilities-animation-config-sound)
+
+[FAQ](https://github.com/SohamTeamIndiaOfficial/WardenLib/wiki/Home/_edit#best-practices)
+
+## 🧱 Requirements
+
+- **Java 21+**
+- **PaperMC 1.21 or newer**
+- **WardenLib** installed on the server
+- *(optional)* [Vault](https://www.spigotmc.org/resources/vault.34315/) for economy support
+
+---
+
 ## Installation
 
 ### plugin.yml
