@@ -347,7 +347,7 @@ wardenlib/
  ┃ ┣ ui/
  ┃ ┃ ┣ UIListener
  ┃ ┃ ┣ UILoader [Deprecated]
- ┃ ┃ ┣ UIStarter [Use this instead of UILoader
+ ┃ ┃ ┣ UIStarter [Use this instead of UILoader]
  ┃ ┃ ┣ UIUtils
  ┃ ┣ Main.java
  ┃ ┣ ScoreboardAPI.java
